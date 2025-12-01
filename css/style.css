@@ -1,0 +1,62 @@
+@import url("https://fonts.google.com/specimen/Barlow+Semi+Condensed");
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #ecf2f8;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto; 
+}
+.card{
+    padding: 25px;
+    border-radius: 10px;
+    color:#ffffff
+
+}
+.purple{
+    background-color:  hsl(263, 55%, 52%);
+}
+.dark{
+background-color: hsl(219, 29%, 14%);
+}
+.white{
+    background-color: white
+    
+}
+
+ .black{
+    background-color: hsl(0, 0%, 7%);
+    color: white;
+} 
+.white2{
+    background-color: white
+ 
+}
+/* .container{
+    max-width: 960px;
+    margin: 100px auto;
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template: auto;
+    column-gap: 10px;
+    row-gap: 10px;
+    background-color: blue;
+    border: skyblue 1px solid ;
+}
+.container .content{
+    display: grid;
+    grid-column: 1fr;
+}
+.item{
+    grid-template-columns: 1fr;
+} */
